@@ -8,12 +8,28 @@ I've been in IT for 25 years, at Infosys and then as a consultant and fractional
 
 | Architecture | The idea in one line | Site | Repo |
 |---|---|---|---|
+| **LIFT** | An open standard for bringing AI into existing applications: Look, Identify, Fit, Test | [site](https://muthu4all.github.io/lift-standard/) | [repo](https://github.com/muthu4all/lift-standard) |
+| **Load-Bearing** | Ten checks before AI agents lean on your existing systems | [site](https://muthu4all.github.io/load-bearing/) | [repo](https://github.com/muthu4all/load-bearing) |
 | **The Compile-Once Enterprise** | The LLM builds tested programs once; plain code runs them | [site](https://muthu4all.github.io/compile-once-enterprise/) | [repo](https://github.com/muthu4all/compile-once-enterprise) |
 | **Proven Autonomy** | An AI agent's freedom, proven per task from verified outcomes, scoped and revocable | [site](https://muthu4all.github.io/proven-autonomy/) | [repo](https://github.com/muthu4all/proven-autonomy) |
 | **Proof Before Price** | Buy AI on a working preview scored against hidden tests, with the price read last | [site](https://muthu4all.github.io/proof-before-price/) | [repo](https://github.com/muthu4all/proof-before-price) |
 | **Agent Motifs** | 14 small circuits that keep AI agents honest, each with an on/off simulation | [site](https://muthu4all.github.io/agent-motifs/) | [repo](https://github.com/muthu4all/agent-motifs) |
 
 Text is CC BY 4.0, code and schemas MIT. Use them, adapt them, and tell me where they break. If one is useful to you, a star on its repo helps other people find it.
+
+## Free learning apps
+
+I also build learning apps for students under [SMACAcademy](https://github.com/SMACAcademy). They're free, run in the browser and need no sign-up.
+
+| App | For | Site |
+|---|---|---|
+| **Centum** | Class 11–12 Physics, Chemistry, Maths, Biology (CBSE, JEE, NEET) | [open](https://smacacademy.github.io/centum/) |
+| **Commerce Study Hub** | CBSE Class 11–12 Accountancy, Business Studies, Economics, Applied Maths | [open](https://smacacademy.github.io/commerce-hub/) |
+| **CA Ladder** | CA Foundation practice | [open](https://smacacademy.github.io/ca-ladder/) |
+| **QuantMaster** | Aptitude and reasoning | [open](https://smacacademy.github.io/quantmaster/) |
+| **Lumen** | Interactive physics lab | [open](https://smacacademy.github.io/lumen/) |
+| **AlgoVerse** | Data structures, algorithms and system design, animated | [open](https://smacacademy.github.io/cl_dsa/) |
+| **Tamizh Quest** | Tamil grammar through play | [open](https://tamilgrammar.com/) |
 
 ## Elsewhere
 
