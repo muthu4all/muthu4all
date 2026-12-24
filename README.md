@@ -13,7 +13,7 @@ I've been in IT for 25 years, at Infosys and then as a consultant and fractional
 | **The Compile-Once Enterprise** | The LLM builds tested programs once; plain code runs them | [site](https://muthu4all.github.io/compile-once-enterprise/) | [repo](https://github.com/muthu4all/compile-once-enterprise) |
 | **Proven Autonomy** | An AI agent's freedom, proven per task from verified outcomes, scoped and revocable | [site](https://muthu4all.github.io/proven-autonomy/) | [repo](https://github.com/muthu4all/proven-autonomy) |
 | **Proof Before Price** | Buy AI on a working preview scored against hidden tests, with the price read last | [site](https://muthu4all.github.io/proof-before-price/) | [repo](https://github.com/muthu4all/proof-before-price) |
-| **Agent Motifs** | 24 small circuits that keep AI agents honest, each with an on/off simulation | [site](https://muthu4all.github.io/agent-motifs/) | [repo](https://github.com/muthu4all/agent-motifs) |
+| **Agent Motifs** | 25 small circuits that keep AI agents honest, each with an on/off simulation | [site](https://muthu4all.github.io/agent-motifs/) | [repo](https://github.com/muthu4all/agent-motifs) |
 | **The Legend** | One address for every concept in the Atlas: agents, patterns, architecture and system design | [site](https://muthu4all.github.io/legend/) | [repo](https://github.com/muthu4all/muthu4all.github.io) |
 
 Text is CC BY 4.0, code and schemas MIT. Use them, adapt them, and tell me where they break. If one is useful to you, a star on its repo helps other people find it.
